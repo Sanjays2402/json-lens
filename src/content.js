@@ -1154,7 +1154,7 @@
   // emitted double-quoted with standard JSON-style escapes.
   const YAML_INDENT = "  ";
   const YAML_PLAIN_SAFE = /^[A-Za-z0-9_](?:[A-Za-z0-9_\-. /]*[A-Za-z0-9_\-./])?$/;
-  const YAML_RESERVED = /^(?:y|Y|yes|Yes|YES|n|N|no|No|NO|true|True|TRUE|false|False|FALSE|on|On|ON|off|Off|OFF|null|Null|NULL|~|[-+]?[0-9][0-9_]*(?:\.[0-9_]*)?(?:[eE][-+]?[0-9]+)?|\.inf|\.Inf|\.INF|\.nan|\.Nan|\.NAN)$/;
+  const YAML_RESERVED = /^(?:y|Y|yes|Yes|YES|n|N|no|No|NO|true|True|TRUE|false|False|FALSE|on|On|ON|off|Off|OFF|null|Null|NULL|~|[-+]?0[xX][0-9a-fA-F_]+|[-+]?0[oO][0-7_]+|[-+]?0[bB][01_]+|[-+]?[0-9][0-9_]*(?:\.[0-9_]*)?(?:[eE][-+]?[0-9]+)?|\d{4}-\d{1,2}-\d{1,2}(?:[tT ]\d{1,2}:\d{2}(?::\d{2}(?:\.\d+)?)?(?:[zZ]|[+-]\d{2}:?\d{2})?)?|\.inf|\.Inf|\.INF|\.nan|\.Nan|\.NAN)$/;
 
   function yamlScalarValue(value) {
     const t = typeOf(value);
